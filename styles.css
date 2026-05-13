@@ -1,0 +1,54 @@
+html {
+  background-color: wheat ;
+  font-family: roboto ;
+}
+h1 {
+  color: red ;
+  text-align: center ;
+  font-size: 50px 
+}
+h2 {
+  color: firebrick ;
+  text-align: center ;
+  font-size: 30px
+}
+b {
+  font-size: 50px ;
+  color: blueviolet;
+  font-family: cursive
+}
+h3 {
+  text-align: center ;
+  font-size: 50px ;
+  color: deeppink
+}
+table, th, td{
+  border: 1px solid black ;
+  border-collapse: separate
+}
+span {
+  font-size: 30px ;
+  color: blue
+}
+td, th { 
+  text-align: center ;
+  width: 70% ;
+  height: 40px
+}
+}
+table { 
+  width: 100%
+}
+tr {
+  background-color: blanchedalmond ;
+  font-size: 20px
+}
+i {
+  color: brown ;
+  font-size: 40px
+}
+img {
+  position: relative;
+  top: 1px;
+  width: 100%
+}
